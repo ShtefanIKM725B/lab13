@@ -1,0 +1,25 @@
+#include <iostream>
+using namespace std;
+double CalculateSequenceValue(int n)
+{
+	if (n == 1)
+	{
+		return 1;
+	}
+	return CalculateSequenceValue(n - 1) + 0.2;
+}
+int main()
+{
+	int n;
+	cout << "Please enter in n [1;11]: ";
+	cin >> n;
+	if (n > 0 && n <= 11)
+	{
+		double result = CalculateSequenceValue(n);
+		cout << "Value of " << n << " is: " << result << endl;
+	}
+	else
+	{
+		cout << "N must be from 1 to 11." << endl;
+	}
+}
